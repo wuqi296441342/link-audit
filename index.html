@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Link Audit · 本地批量死链外链巡检器</title>
+<style>
+body{max-width:780px;margin:48px auto;padding:0 24px;font:16px/1.8 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#1f2328}
+h1{font-size:28px;margin-bottom:8px}
+h2{font-size:20px;margin-top:32px;border-bottom:1px solid #d0d7de;padding-bottom:6px}
+a{color:#0969da}
+code,pre{background:#f6f8fa;border-radius:4px}
+code{padding:2px 5px}
+pre{padding:12px 16px;overflow-x:auto;font-size:14px}
+li{margin:6px 0}
+.lead{color:#57606a;font-size:17px}
+.buy{display:inline-block;background:#0969da;color:#fff;padding:10px 20px;border-radius:6px;text-decoration:none;font-weight:600;margin:10px 0}
+.buy:hover{background:#0757ab}
+.note{background:#fff4e5;border-left:4px solid #d97706;padding:10px 14px;margin:18px 0}
+.foot{color:#57606a;font-size:13px;margin-top:40px;border-top:1px solid #d0d7de;padding-top:14px}
+</style>
+</head>
+<body>
+<h1>Link Audit · 本地死链巡检</h1>
+<p class="lead">批量检查独立站、商品页、文档库里的外链，找出 404、500、超时和异常跳转，导出 CSV + Markdown + JSON 报告，URL 清单不上传。</p>
+
+<div class="note">纯本地单文件 · 零依赖 · 零账号 · 不上传 URL 清单</div>
+
+<ul>
+  <li>从 <code>.txt</code> / <code>.csv</code> / <code>.md</code> 自动提取 URL 并去重，支持批量文件夹</li>
+  <li>HEAD 优先，405 / 501 / 403 自动回退 GET；记录状态码、最终跳转地址、耗时、错误类型</li>
+  <li>自动分类 200 / 3xx / 4xx / 5xx / 超时 / 失败，坏链一目了然</li>
+  <li>导出 CSV（Excel 直开）+ Markdown 巡检报告 + JSON 明细</li>
+  <li>免费版单次最多 20 条；<strong>¥29 买断</strong>解锁无限条 + 自定义并发/超时 + 批量文件夹扫描</li>
+</ul>
+
+<h2>快速试用</h2>
+<pre>python link_audit.py init
+python link_audit.py audit --in urls.txt --out dist</pre>
+<p>输出在 <code>dist/</code>：<code>link_report.csv</code>、<code>link_report.md</code>、<code>link_report.json</code>。</p>
+
+<h2>Pro 激活</h2>
+<pre>python link_audit.py verify --code 你的授权码
+set LINK_AUDIT_CODE=你的授权码</pre>
+<p>付款后爱发电自动发送一码一单的 Pro 授权码，长期有效。</p>
+
+<p><a class="buy" href="https://afdian.com/a/local-ai-tools?plan_id=6465344c018911f2b4d652540083324c">¥29 买断 · 微信 / 支付宝（爱发电自动发码）</a></p>
+
+<h2>适合谁</h2>
+<ul>
+  <li>独立站 / 外贸站：上线前和定期巡检产品页、外链、落地页</li>
+  <li>内容创作者：检查文章里的参考资料、友链是否失效</li>
+  <li>小团队文档库：批量查帮助中心、知识库里的链接可达性</li>
+</ul>
+
+<h2>隐私</h2>
+<p>所有巡检请求都由你本机直接发出，不经过任何中转服务，不上传 URL 清单和报告。</p>
+
+<p class="foot">Link Audit · 本地工具系列 · 23/23 实测通过 · 购买支持：爱发电（微信 / 支付宝）</p>
+</body>
+</html>
